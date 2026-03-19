@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Browser Biodata Dika</title>
+<style>
+body {
+  font-family: Arial;
+  text-align: center;
+  background: #0f172a;
+  color: white;
+}
+h1 {
+  margin-top: 40px;
+}
+.box {
+  background: #1e293b;
+  padding: 20px;
+  border-radius: 12px;
+  display: inline-block;
+}
+input {
+  padding: 10px;
+  width: 220px;
+  border-radius: 8px;
+  border: none;
+}
+button {
+  padding: 10px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+}
+#hasil {
+  margin-top: 20px;
+  font-size: 18px;
+}
+img {
+  width: 80px;
+  margin-bottom: 10px;
+}
+</style>
+</head>
+
+<body>
+
+<h1>Browser Biodata</h1>
+<p>Ketik: profil / sekolah / hobi / kontak</p>
+
+<div class="box">
+
+  <!-- GAMBAR -->
+  <img src="https://cdn2.thecatapi.com/images/MTY3ODIyMQ.jpg">
+
+  <br>
+
+  <input type="text" id="search" placeholder="Cari...">
+  <br><br>
+  <button onclick="cari()">Cari</button>
+
+  <div id="hasil">
+    <b>Nama:</b> Dika Wigunatama<br>
+    <b>Umur:</b> 13<br>
+    <b>Sekolah:</b> SDN 2 SUKATANI<br>
+    <b>Hobi:</b> Main sepeda<br>
+    <b>Kontak:</b> 083138451518
+  </div>
+
+</div>
+
+<script>
+function cari(){
+  let input = document.getElementById("search").value.toLowerCase();
+
+  if(input == "profil"){
+    document.getElementById("hasil").innerHTML =
+    "<b>Nama:</b> Dika Wigunatama<br><b>Umur:</b> 13";
+  }
+  else if(input == "sekolah"){
+    document.getElementById("hasil").innerHTML =
+    "<b>Sekolah:</b> SDN 2 SUKATANI";
+  }
+  else if(input == "hobi"){
+    document.getElementById("hasil").innerHTML =
+    "<b>Hobi:</b> Main sepeda";
+  }
+  else if(input == "kontak"){
+    document.getElementById("hasil").innerHTML =
+    "<b>Kontak:</b> 083138451518";
+  }
+  else{
+    document.getElementById("hasil").innerHTML =
+    "Data tidak ditemukan";
+  }
+}
+</script>
+
+</body>
+</html>
